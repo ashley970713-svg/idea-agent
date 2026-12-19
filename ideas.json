@@ -1,0 +1,53 @@
+[
+  {
+    "id": "b8cd4afb",
+    "text": "想到一個深海生物配色很適合畫插畫",
+    "category": "靈感",
+    "tags": [
+      "深海生物",
+      "配色",
+      "插畫"
+    ],
+    "summary": "發想利用深海生物的獨特色彩配置，作為後續繪製插畫的創意題材。",
+    "created_at": "2026-12-19 16:57:42",
+    "source": "gemini"
+  },
+  {
+    "id": "ec25a264",
+    "text": "下週要做期末報告，記得先整理截圖",
+    "category": "待辦",
+    "tags": [
+      "期末報告",
+      "截圖整理"
+    ],
+    "summary": "下週需進行期末報告，提醒自己務必先將相關截圖整理完成。",
+    "created_at": "2026-12-19 16:54:17",
+    "source": "gemini"
+  },
+  {
+    "id": "demo-003",
+    "text": "這週五之前要完成 Streamlit 側邊欄的 API Key 輸入框，還要確認沒有填寫 Key 的時候也能切回關鍵字規則模式，避免課堂展示時發生錯誤。",
+    "category": "待辦",
+    "tags": [
+      "Streamlit",
+      "期末專題",
+      "測試"
+    ],
+    "summary": "週五前完成 API Key 側邊欄設定並驗證無 Key 規則備援模式。",
+    "created_at": "2026-12-17 19:30:00",
+    "source": "demo"
+  },
+  {
+    "id": "demo-002",
+    "text": "Google 官方的 google-genai Python SDK 支援 Structured Outputs，只要把 Pydantic BaseModel 放進 response_schema，就能穩定回傳 JSON 格式的分類與標籤。",
+    "category": "參考",
+    "tags": [
+      "Gemini",
+      "Python",
+      "技術文件"
+    ],
+    "summary": "google-genai SDK 搭配 Pydantic response_schema 可穩定輸出結構化 JSON。",
+    "created_at": "2026-12-16 10:05:00",
+    "source": "demo"
+  }
+]
